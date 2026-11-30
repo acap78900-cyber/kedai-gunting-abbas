@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="Abbas Barber Shop — Potongan rambut lelaki RM20. Tempah slot anda melalui WhatsApp.">
+  <title>Abbas Barber Shop | Look Sharp. Feel Confident.</title>
+  <style>
+    :root{--gold:#d5ae68;--bg:#0b0b0b;--panel:#151515;--muted:#aaa}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    .gold{color:var(--gold)}
+    .eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:800}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#111;font-weight:800;padding:15px 23px;border-radius:5px;text-decoration:none;border:0;cursor:pointer;width:100%;font-size:14px;letter-spacing:1px;transition:transform .2s,background .2s}
+    .btn:hover{background:#e6c58b;transform:translateY(-2px)}
+    .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .section{padding:65px 0}
+    h2{font-size:clamp(27px,5vw,42px);line-height:1.08;margin:12px 0 15px;font-weight:900;letter-spacing:-1.5px}
+    p{color:var(--muted);line-height:1.7;font-size:14px}
+    .nav{height:68px;border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:17px;font-weight:900;letter-spacing:2px}
+    .brand span{color:var(--gold)}
+    .nav-link{font-size:11px;font-weight:bold;text-decoration:none;letter-spacing:1px;color:var(--gold)}
+    .hero{min-height:490px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px;padding-top:45px;padding-bottom:45px}
+    .hero h1{font-size:clamp(48px,8vw,88px);line-height:.91;letter-spacing:-5px;margin:20px 0;font-weight:900}
+    .hero h1 span{color:var(--gold)}
+    .hero-copy{max-width:480px}
+    .hero-cta{max-width:230px;margin-top:25px}
+    .hero-art{min-height:330px;border:1px solid #51432b;border-radius:8px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#51432b 0%,#242019 35%,#101010 75%);display:flex;align-items:center;justify-content:center}
+    .hero-art:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #a9854e;border-radius:50%;box-shadow:0 0 0 18px #d5ae680a,0 0 0 38px #d5ae6808}
+    .symbol{font-size:105px;color:#e1c28a;z-index:1;text-shadow:0 8px 30px #000}
+    .art-label{position:absolute;bottom:18px;left:18px;right:18px;text-align:center;font-size:10px;letter-spacing:4px;color:#e2c994}
+    .stats{display:flex;gap:25px;margin-top:30px;flex-wrap:wrap}
+    .stat strong{display:block;font-size:20px;color:var(--gold)}
+    .stat small{color:#888;font-size:10px;letter-spacing:1px}
+    .service{background:#151515;border:1px solid #393027;border-radius:9px;padding:24px;max-width:500px}
+    .price{font-size:48px;font-weight:900;color:var(--gold);margin:15px 0}
+    .price span{font-size:13px;color:#aaa;font-weight:normal}
+    .service ul{list-style:none;padding:0;margin:22px 0}
+    .service li{padding:10px 0;border-bottom:1px solid #303030;color:#ccc;font-size:13px}
+    .service li:before{content:"✦";color:var(--gold);margin-right:12px}
+    .dark-section{background:#101010}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .feature{background:#151515;border:1px solid #292929;padding:20px;border-radius:7px}
+    .feature b{color:var(--gold);font-size:23px}
+    .feature h3{font-size:14px;margin:12px 0 5px}
+    .feature p{font-size:12px;margin:0}
+    .booking{background:#131313;border:1px solid #403727;border-radius:10px;padding:23px}
+    .booking-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #39332a;padding-bottom:15px;gap:12px}
+    .booking-head strong{font-size:18px}
+    .booking-head .total{font-size:25px;color:var(--gold)}
+    .field{margin:15px 0}
+    label{display:block;font-size:11px;letter-spacing:1px;color:#c5a76e;margin-bottom:8px;font-weight:700}
+    input,select,textarea{width:100%;background:#0b0b0b;border:1px solid #393939;border-radius:5px;color:white;padding:14px;font-size:14px;font-family:inherit}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+    input[type=date]{color-scheme:dark}
+    textarea{resize:vertical}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .total-row{background:#211d17;padding:13px;border-radius:5px;margin:18px 0;display:flex;justify-content:space-between}
+    .total-row span{font-size:12px;color:#bbb}
+    .total-row strong{color:var(--gold)}
+    .notice{font-size:11px;color:#aaa;margin-top:12px;text-align:center}
+    .success{display:none;margin-top:15px;background:#1a291d;border:1px solid #35563b;padding:14px;border-radius:6px;color:#b6e4ba;font-size:13px}
+    .visit{text-align:center;padding:30px 0 55px}
+    .visit .btn{max-width:280px}
+    footer{border-top:1px solid #292929;padding:30px 0;text-align:center}
+    footer p{font-size:11px}
+    @media(max-width:650px){
+      .hero{grid-template-columns:1fr;gap:30px;padding-top:55px}
+      .hero-art{min-height:230px}
+      .hero h1{letter-spacing:-3px}
+      .feature-grid{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .section{padding:48px 0}
+      .booking{padding:17px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="Abbas Barber Shop">ABBAS <span>BARBER</span></a>
+    <a class="nav-link" href="#booking">BOOK NOW ↗</a>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow">GROOMING • STYLE • CONFIDENCE</div>
+        <h1>LOOK<br>SHARP.<br><span>FEEL</span><br>CONFIDENT.</h1>
+        <p>Gaya rambut kemas. Penampilan lebih yakin. Pengalaman gunting rambut yang mengutamakan ketelitian dan kepuasan anda.</p>
+        <div class="hero-cta"><a href="#booking" class="btn">TEMPAH SEKARANG ↗</a></div>
+        <div class="stats">
+          <div class="stat"><strong>RM20</strong><small>HARGA GUNTING</small></div>
+          <div class="stat"><strong>12–8</strong><small>WAKTU OPERASI</small></div>
+          <div class="stat"><strong>DAILY</strong><small>OPEN DAILY</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi gunting barber">
+        <div class="symbol" aria-hidden="true">✂</div>
+        <div class="art-label">YOUR STYLE. OUR PRECISION.</div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="service">
+      <div class="eyebrow">OUR SERVICE</div>
+      <h2>KEEP IT CLEAN.<br><span class="gold">KEEP IT CLASSIC.</span></h2>
+      <p>Penampilan yang kemas bermula dengan potongan rambut yang tepat.</p>
+      <article class="service">
+        <div class="eyebrow">POPULAR PACKAGE</div>
+        <h3 style="font-size:23px;margin:12px 0">Haircut Package</h3>
+        <div class="price">RM20<span> / sesi</span></div>
+        <ul>
+          <li>Potongan rambut lelaki</li>
+          <li>Kemasan dan styling asas</li>
+          <li>Perkhidmatan barber</li>
+          <li>Bayaran di kedai</li>
+        </ul>
+        <a href="#booking" class="btn">PILIH PAKEJ INI</a>
+      </article>
+    </section>
+
+    <section class="dark-section">
+      <div class="wrap section">
+        <div class="eyebrow">WHY ABBAS BARBER SHOP</div>
+        <h2>MORE THAN<br><span class="gold">JUST A HAIRCUT.</span></h2>
+        <div class="feature-grid">
+          <article class="feature"><b>01</b><h3>Clean Style</h3><p>Potongan rambut kemas untuk penampilan lebih yakin.</p></article>
+          <article class="feature"><b>02</b><h3>Easy Booking</h3><p>Tempahan mudah terus melalui WhatsApp.</p></article>
+          <article class="feature"><b>03</b><h3>Affordable</h3><p>Harga mesra poket, hanya RM20.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="booking">
+      <div class="eyebrow">ONLINE APPOINTMENT</div>
+      <h2>BOOK YOUR<br><span class="gold">NEXT CUT.</span></h2>
+      <p>Isi maklumat di bawah. Butiran tempahan akan dimasukkan secara automatik ke dalam mesej WhatsApp anda.</p>
+      <div class="booking">
+        <div class="booking-head">
+          <div><div class="eyebrow">SELECTED PACKAGE</div><strong>Haircut Package</strong></div>
+          <strong class="total">RM20</strong>
+        </div>
+        <form id="booking-form">
+          <div class="field">
+            <label for="customer-name">NAMA PENUH *</label>
+            <input id="customer-name" name="name" required maxlength="70" autocomplete="name" placeholder="Masukkan nama anda">
+          </div>
+          <div class="field">
+            <label for="customer-phone">NOMBOR TELEFON *</label>
+            <input id="customer-phone" name="phone" required type="tel" maxlength="20" autocomplete="tel" placeholder="Contoh: 0123456789">
+          </div>
+          <div class="grid2">
+            <div class="field">
+              <label for="booking-date">TARIKH TEMPAHAN *</label>
+              <input id="booking-date" name="date" required type="date">
+            </div>
+            <div class="field">
+              <label for="booking-time">MASA TEMPAHAN *</label>
+              <select id="booking-time" name="time" required>
+                <option value="">Pilih masa</option>
+                <option>12:00 PM</option><option>1:00 PM</option>
+                <option>2:00 PM</option><option>3:00 PM</option>
+                <option>4:00 PM</option><option>5:00 PM</option>
+                <option>6:00 PM</option><option>7:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="hair-style">GAYA RAMBUT / PERMINTAAN KHAS</label>
+            <textarea id="hair-style" name="style" rows="3" maxlength="300" placeholder="Contoh: Low fade, taper, classic cut..."></textarea>
+          </div>
+          <div class="total-row"><span>JUMLAH TEMPAHAN</span><strong>RM20.00</strong></div>
+          <button class="btn" type="submit">HANTAR TEMPAHAN KE WHATSAPP ↗</button>
+          <p class="notice">Tiada bayaran online diperlukan. Bayaran dibuat di kedai.</p>
+          <div class="success" id="booking-status" role="status" aria-live="polite">WhatsApp sedang dibuka. Sila semak mesej dan tekan SEND untuk menghantar tempahan anda.</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap visit">
+      <div class="eyebrow">VISIT OUR SHOP</div>
+      <h2 style="font-size:27px">LET'S GET YOU<br><span class="gold">LOOKING SHARP.</span></h2>
+      <p>Abbas Barber Shop<br>Kota Belud, Sabah</p>
+      <p><strong style="color:#fff">Waktu operasi</strong><br>Setiap hari • 12:00 PM – 8:00 PM</p>
+      <a href="https://wa.me/60185759276" target="_blank" rel="noopener noreferrer" class="btn">WHATSAPP KAMI ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand">ABBAS <span>BARBER</span> SHOP</div>
+    <p>LOOK SHARP. FEEL CONFIDENT.</p>
+    <p>© <span id="year"></span> ABBAS BARBER SHOP. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <script>
+    (() => {
+      "use strict";
+      const form = document.getElementById("booking-form");
+      const dateInput = document.getElementById("booking-date");
+      const status = document.getElementById("booking-status");
+      const today = new Date();
+      const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+        .toISOString().slice(0, 10);
+      dateInput.min = localToday;
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+
+        const name = document.getElementById("customer-name").value.trim();
+        const phone = document.getElementById("customer-phone").value.trim();
+        const date = dateInput.value;
+        const time = document.getElementById("booking-time").value;
+        const style = document.getElementById("hair-style").value.trim();
+
+        if (new Date(date + "T00:00:00") < new Date(localToday + "T00:00:00")) {
+          alert("Sila pilih tarikh hari ini atau tarikh akan datang.");
+          return;
+        }
+
+        const message = [
+          "✂️ *TEMPAHAN BARU — ABBAS BARBER SHOP*",
+          "",
+          "📋 *MAKLUMAT PELANGGAN*",
+          "Nama: " + name,
+          "Telefon: " + phone,
+          "",
+          "📅 *BUTIRAN TEMPAHAN*",
+          "Pakej: Haircut Package",
+          "Harga: RM20",
+          "Tarikh: " + date,
+          "Masa: " + time,
+          "Gaya / permintaan: " + (style || "Tiada"),
+          "",
+          "💳 Bayaran: Di kedai",
+          "",
+          "Mohon sahkan slot tempahan saya. Terima kasih!"
+        ].join("\n");
+
+        const whatsappUrl = "https://wa.me/60185759276?text=" + encodeURIComponent(message);
+        status.style.display = "block";
+        const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        if (!opened) {
+          status.textContent = "Pelayar menyekat tetingkap baharu. Tekan pautan ini untuk membuka WhatsApp.";
+          const link = document.createElement("a");
+          link.href = whatsappUrl;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = " Buka WhatsApp";
+          link.style.color = "#d5ae68";
+          status.appendChild(link);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
